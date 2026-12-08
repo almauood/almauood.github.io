@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://almauood.github.io/sitemap.xml
